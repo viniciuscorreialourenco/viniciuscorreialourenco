@@ -1,28 +1,58 @@
-### Olá! Eu sou o Vinicius Lourenço.
+<!-- Apresentação oficial de Vinicius Correia Lourenço. Imagens locais, sem rastreadores externos. -->
+<p align="center">
+  <img src="assets/banner.svg" alt="Vinicius Correia Lourenço — Educação, tecnologia e desenvolvimento. Mongaguá, SP, Brasil." width="960">
+</p>
+<p align="center">
+  <a href="https://viniciuscl.com.br/"><strong>PORTFÓLIO</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/viniciuscorreialourenco/"><strong>LINKEDIN</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/viniciuscorreialourenco/"><strong>INSTAGRAM</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:contato@viniciuscl.com.br"><strong>CONTATO</strong></a>
+</p>
 
-- 🌱 Estudando javascript ...
+## 01 / Sobre mim
 
-<div align="center">
-  <a href="https://github.com/viniciuscorreialourenco">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=viniciuscorreialourenco&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viniciuscorreialourenco&layout=compact&langs_count=7&theme=dark"/>
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Rafa-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-<!--   <img align="right" alt="Rafa-pic" height="150" style="border-radius:50px;" src="https://media.discordapp.net/attachments/639956127056134178/890373478988013628/Publicacoes_Instagram_1_1.png?width=676&height=676"> -->
-</div>
-  
- ##
-  
-<div> 
-  <a href="https://www.youtube.com/channel/UCX5L3O7_6SN8OxqqPZTQulA" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://www.instagram.com/viniciuscorreialourenco/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:vinicius.correia.lourenco@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/viniciuscorreialourenco/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  
-  ![Snake animation](https://github.com/viniciuscorreialourenco/viniciuscorreialourenco/blob/output/github-contribution-grid-snake.svg)
-</div>
-  
+Sou técnico em Desenvolvimento de Sistemas e em Manutenção e Suporte em Informática, atuo na educação municipal e curso Licenciatura em Educação Especial.
+
+Desenvolvo projetos web, aplicativos Android e materiais educacionais inclusivos. Meu interesse está na construção de soluções úteis, com atenção à experiência das pessoas, à acessibilidade e ao aprendizado contínuo.
+
+## 02 / Projetos em destaque
+
+<a href="https://viniciuscl.com.br/"><img src="assets/portfolio.svg" alt="Vinicius CL — Portfólio pessoal, projetos, formação e textos." width="960"></a>
+
+<a href="https://viniciuscl.com.br/vlo-livros/"><img src="assets/livros.svg" alt="VLO Livros — Aplicativo Android para organizar estantes e registrar o progresso de leitura." width="960"></a>
+
+<a href="https://vloclick.com.br/"><img src="assets/click.svg" alt="VLO Click — Ferramenta beta de análise de sinais de risco em links. Não garante a segurança de um endereço." width="960"></a>
+
+<a href="https://viniciuscl.com.br/atividades-inclusivas/"><img src="assets/atividades.svg" alt="Atividades Inclusivas — Materiais gratuitos para fins educacionais do primeiro ao quinto ano." width="960"></a>
+
+## 03 / Formação
+
+| Formação | Instituição | Situação |
+| :--- | :--- | :--- |
+| Licenciatura em Educação Especial | Instituto Superior de Educação Santa Cecília | Em andamento |
+| Técnico em Desenvolvimento de Sistemas | Etec Adolpho Berezin | Concluído |
+| Técnico em Manutenção e Suporte em Informática | Etec Adolpho Berezin | Concluído |
+
+## 04 / Tecnologias e áreas de atuação
+
+**Desenvolvimento web**<br>
+HTML5 · CSS3 · JavaScript · Bootstrap
+
+**Desenvolvimento de sistemas**<br>
+Aplicativos web · Desenvolvimento Android · Git e GitHub
+
+**Suporte e educação**<br>
+Manutenção de computadores · Suporte técnico · Tecnologia educacional · Acessibilidade digital · Educação inclusiva
+
+## 05 / Vamos conversar
+
+Para conhecer meus projetos e entrar em contato:
+
+- **Site:** [viniciuscl.com.br](https://viniciuscl.com.br/)
+- **E-mail profissional:** [contato@viniciuscl.com.br](mailto:contato@viniciuscl.com.br)
+- **LinkedIn:** [Vinicius Correia Lourenço](https://www.linkedin.com/in/viniciuscorreialourenco/)
+- **Instagram:** [@viniciuscorreialourenco](https://www.instagram.com/viniciuscorreialourenco/)
+
+---
+
+<p align="center"><sub>VINICIUS CL · EDUCAÇÃO, TECNOLOGIA E VIDA REAL</sub></p>
